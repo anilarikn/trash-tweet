@@ -42,6 +42,9 @@ export function createFragmentLayer(el: HTMLElement, maxPieces = 24): FragmentLa
   template.removeAttribute('id');
   template.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id'));
   template.querySelectorAll('.bb-action').forEach((n) => n.remove());
+  // Copies are for looks only: nothing in them may load, run or be focused.
+  template.querySelectorAll('iframe, script, object, embed, form').forEach((n) => n.remove());
+  template.setAttribute('inert', '');
   const sources: (HTMLVideoElement | HTMLCanvasElement)[] = [];
   const liveMedia = Array.from(el.querySelectorAll<HTMLVideoElement | HTMLCanvasElement>('video, canvas'));
   Array.from(template.querySelectorAll<HTMLElement>('video, canvas')).forEach((node, i) => {
