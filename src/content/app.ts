@@ -53,7 +53,7 @@ export interface AppOptions {
 }
 
 /** Wires settings, injector and controller together for a page. */
-export async function startBurnBlock(options: AppOptions = {}) {
+export async function startTrashTweet(options: AppOptions = {}) {
   let settings: Settings = { ...DEFAULT_SETTINGS };
   try {
     settings = await loadSettings();

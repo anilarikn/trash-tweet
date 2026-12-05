@@ -1,5 +1,5 @@
 /**
- * Mock posts that mirror the parts of X's markup BurnBlock relies on
+ * Mock posts that mirror the parts of X's markup Trash Tweet relies on
  * (article[data-testid=tweet], User-Name, status permalink with <time>,
  * quoted post as div[role=link], action bar role=group, caret button).
  * Used by the playground and by the tests.

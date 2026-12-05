@@ -1,7 +1,7 @@
 /**
  * A tiny imitation of X's "More" menu, block confirmation sheet and toasts,
  * so the real nativeActions code can be exercised without an X account.
- * Markup mirrors the data-testids BurnBlock looks for.
+ * Markup mirrors the data-testids Trash Tweet looks for.
  */
 
 export type FakeMode = 'ok' | 'no-menu' | 'no-confirm' | 'silent-fail';

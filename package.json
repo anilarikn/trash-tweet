@@ -1,8 +1,8 @@
 {
-  "name": "burnblock",
+  "name": "trash-tweet",
   "version": "1.0.0",
   "private": true,
-  "description": "BurnBlock: a Chrome extension that burns, shreds or blows up unwanted posts on X, then hides, mutes or blocks.",
+  "description": "Trash Tweet: a Chrome extension that burns, shreds or blows up unwanted posts on X, then hides, mutes or blocks.",
   "license": "MIT",
   "repository": {
     "type": "git",

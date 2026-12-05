@@ -1,4 +1,4 @@
-import { startBurnBlock } from '../src/content/app';
+import { startTrashTweet } from '../src/content/app';
 import { playEffect } from '../src/effects';
 import { engineDefaults, type BurnHandle } from '../src/effects/fire/engine';
 import { loadStats, onStatsChanged, saveSettings, type DefaultAction, type EffectKind, type Intensity, type Stats } from '../src/shared/settings';
@@ -18,7 +18,7 @@ renderPosts();
 const fake = installFakeX();
 
 await saveSettings({ defaultAction: 'animate' });
-await startBurnBlock({ native: performNativeAction });
+await startTrashTweet({ native: performNativeAction });
 
 const sync = async () => {
   await saveSettings({
@@ -42,7 +42,7 @@ $('fakeMode').addEventListener('input', () => (fake.mode = $<HTMLSelectElement>(
 $('renderer').addEventListener('input', () => (engineDefaults.renderer = $<HTMLSelectElement>('renderer').value as 'auto' | 'canvas'));
 $('reduced').addEventListener('input', () => (engineDefaults.reducedMotion = $<HTMLInputElement>('reduced').checked));
 $('reset').addEventListener('click', () => {
-  localStorage.removeItem('burnblock:hiddenIds');
+  localStorage.removeItem('trashtweet:hiddenIds');
   renderPosts();
 });
 
@@ -99,7 +99,7 @@ let lastT = performance.now();
 const tick = (now: number) => {
   frames++;
   if (now - lastT > 500) {
-    const busy = document.querySelector('.burnblock-overlay');
+    const busy = document.querySelector('.tt-overlay');
     $('fps').textContent = busy ? `${Math.round((frames * 1000) / (now - lastT))} fps` : 'idle';
     frames = 0;
     lastT = now;

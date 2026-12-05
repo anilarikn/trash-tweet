@@ -42,11 +42,11 @@ await build({
     lib: {
       entry: resolve(root, 'src/content/index.ts'),
       formats: ['iife'],
-      name: 'BurnBlock',
+      name: 'TrashTweet',
       fileName: () => 'content.js',
     },
     watch,
   },
 });
 
-console.log(watch ? 'BurnBlock: watching for changes → dist/' : 'BurnBlock: built → dist/');
+console.log(watch ? 'Trash Tweet: watching for changes → dist/' : 'Trash Tweet: built → dist/');

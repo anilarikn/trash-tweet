@@ -18,7 +18,7 @@ function sized(el: HTMLElement, w = 400, h = 200) {
   el.getBoundingClientRect = () => ({ left: 10, top: 20, width: w, height: h, right: 10 + w, bottom: 20 + h, x: 10, y: 20, toJSON() {} }) as DOMRect;
 }
 
-const leftovers = () => document.querySelectorAll('.bb-fragments, .burnblock-overlay').length;
+const leftovers = () => document.querySelectorAll('.bb-fragments, .tt-overlay').length;
 
 describe.each<EffectKind>(['shred', 'bomb'])('%s effect lifecycle', (effect) => {
   let el: HTMLElement;
@@ -30,7 +30,7 @@ describe.each<EffectKind>(['shred', 'bomb'])('%s effect lifecycle', (effect) => 
     stub2d();
   });
   afterEach(() => {
-    document.querySelectorAll('.bb-fragments, .burnblock-overlay').forEach((n) => n.remove());
+    document.querySelectorAll('.bb-fragments, .tt-overlay').forEach((n) => n.remove());
     vi.useRealTimers();
     vi.restoreAllMocks();
   });
@@ -42,7 +42,7 @@ describe.each<EffectKind>(['shred', 'bomb'])('%s effect lifecycle', (effect) => 
     await vi.advanceTimersByTimeAsync(600);
     const clones = document.querySelectorAll('.bb-fragments > article');
     expect(clones.length).toBeGreaterThan(0);
-    // Clones carry no ids and no injected BurnBlock button.
+    // Clones carry no ids and no injected Trash Tweet button.
     expect(document.querySelectorAll('#p')).toHaveLength(1);
     expect(document.querySelectorAll('.bb-fragments .bb-action')).toHaveLength(0);
 

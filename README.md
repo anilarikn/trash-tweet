@@ -1,8 +1,8 @@
-# BurnBlock 🔥
+# Trash Tweet 🔥
 
 > Don't argue. Just burn it.
 
-BurnBlock is an open-source Chrome extension for X (Twitter). It adds a small flame button to every post. Click it and the post burns, gets shredded or is blown up. Then BurnBlock hides the post, mutes its author or blocks its author, whichever you chose.
+Trash Tweet is an open-source Chrome extension for X (Twitter). It adds a small flame button to every post. Click it and the post burns, gets shredded or is blown up. Then Trash Tweet hides the post, mutes its author or blocks its author, whichever you chose.
 
 No account, no server, no tracking. Everything runs in your browser.
 
@@ -18,7 +18,7 @@ No account, no server, no tracking. Everything runs in your browser.
   - Right-click the flame to pick an effect and an action for one post.
   - <kbd>Alt</kbd>+click anywhere on a post.
 - **Safe block and mute:**
-  - BurnBlock uses X's own menu and confirmation, only after you click.
+  - Trash Tweet uses X's own menu and confirmation, only after you click.
   - It checks that the menu item names the post's exact author.
   - It confirms that X actually applied the action. If X didn't, the post comes back and you get a clear message.
 - **Simple popup:** pick an effect and an action. Speed, intensity, sound, confirmation and "ask every time" are under *More settings*.
@@ -43,13 +43,13 @@ Then load it in Chrome:
 3. Click **Load unpacked** and select the `dist/` folder.
 4. Open [x.com](https://x.com). Every post now has a flame button.
 
-After pulling new changes, run `npm run build` again. Then click the reload icon on the BurnBlock card in `chrome://extensions`.
+After pulling new changes, run `npm run build` again. Then click the reload icon on the Trash Tweet card in `chrome://extensions`.
 
 ## Privacy
 
 - The only permission is `storage`, used for your settings, statistics and the list of hidden post IDs.
 - No network requests, analytics or remote code.
-- BurnBlock never reads your X session, tokens or private API. It clicks the same menu items you would.
+- Trash Tweet never reads your X session, tokens or private API. It clicks the same menu items you would.
 - The effects never read the post's pixels. The fire is drawn on top of the post, and the shredder and the bomb animate copies of the post's DOM.
 
 ## Development

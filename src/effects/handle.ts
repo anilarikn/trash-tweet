@@ -82,7 +82,7 @@ export function createOverlayCanvas(w: number, h: number, maxPixels = 2_000_000)
   const scale = Math.min(2, dpr, Math.sqrt(maxPixels / Math.max(1, w * h)));
   canvas.width = Math.max(1, Math.round(w * scale));
   canvas.height = Math.max(1, Math.round(h * scale));
-  canvas.className = 'burnblock-overlay';
+  canvas.className = 'tt-overlay';
   canvas.setAttribute('aria-hidden', 'true');
   Object.assign(canvas.style, {
     position: 'fixed',

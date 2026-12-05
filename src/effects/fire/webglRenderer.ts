@@ -29,7 +29,7 @@ function finishProgram(gl: WebGL2RenderingContext, p: Pending): boolean {
   const ok = gl.getProgramParameter(p.prog, gl.LINK_STATUS) as boolean;
   if (!ok && !gl.isContextLost()) {
     const logs = p.shaders.map((s) => gl.getShaderInfoLog(s)).join('\n');
-    console.warn('BurnBlock: shader failed to build\n' + logs + gl.getProgramInfoLog(p.prog));
+    console.warn('Trash Tweet: shader failed to build\n' + logs + gl.getProgramInfoLog(p.prog));
   }
   for (const s of p.shaders) {
     gl.detachShader(p.prog, s);

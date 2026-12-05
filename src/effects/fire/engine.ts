@@ -129,7 +129,7 @@ export function burn(el: HTMLElement, opts: BurnOptions = {}): BurnHandle {
 
   const makeCanvas = () => {
     const c = document.createElement('canvas');
-    c.className = 'burnblock-overlay';
+    c.className = 'tt-overlay';
     c.setAttribute('aria-hidden', 'true');
     c.width = Math.max(1, Math.round(cw * scale));
     c.height = Math.max(1, Math.round(ch * scale));

@@ -69,7 +69,7 @@ const chromeArea: Area = {
   },
 };
 
-const PREFIX = 'burnblock:';
+const PREFIX = 'trashtweet:';
 const shimListeners = new Set<(c: Changes) => void>();
 const shimArea: Area = {
   async get(key) {

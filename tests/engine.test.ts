@@ -35,11 +35,11 @@ describe('fire engine lifecycle', () => {
   it('renders, then disposes the overlay and leaves the element invisible', async () => {
     stub2d();
     const h = burn(el, { durationMs: 1000, renderer: 'canvas' });
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(1);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(1);
     expect(isBurning(el)).toBe(true);
     await vi.advanceTimersByTimeAsync(1300);
     await expect(h.finished).resolves.toBe('done');
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(0);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(0);
     expect(isBurning(el)).toBe(false);
     expect(el.style.visibility).toBe('hidden');
     h.restore(0);
@@ -59,7 +59,7 @@ describe('fire engine lifecycle', () => {
     await vi.advanceTimersByTimeAsync(200);
     h.cancel();
     await expect(h.finished).resolves.toBe('aborted');
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(0);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(0);
     expect(el.style.visibility).toBe('');
   });
 
@@ -70,7 +70,7 @@ describe('fire engine lifecycle', () => {
     el.remove();
     await vi.advanceTimersByTimeAsync(50);
     await expect(h.finished).resolves.toBe('aborted');
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(0);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(0);
   });
 
   it('runs concurrent burns independently', async () => {
@@ -81,13 +81,13 @@ describe('fire engine lifecycle', () => {
     sized(b, 300, 120);
     const ha = burn(a, { durationMs: 800, renderer: 'canvas' });
     const hb = burn(b, { durationMs: 1200, renderer: 'canvas' });
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(2);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(2);
     await vi.advanceTimersByTimeAsync(1000);
     await expect(ha.finished).resolves.toBe('done');
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(1);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(1);
     await vi.advanceTimersByTimeAsync(400);
     await expect(hb.finished).resolves.toBe('done');
-    expect(document.querySelectorAll('.burnblock-overlay')).toHaveLength(0);
+    expect(document.querySelectorAll('.tt-overlay')).toHaveLength(0);
   });
 });
 
