@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BurnBlock — Playground</title>
+    <link rel="stylesheet" href="/content.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-theme="dark">
+    <aside class="pg-panel">
+      <h1><span class="pg-logo">🔥</span> BurnBlock playground</h1>
+      <p class="pg-note">
+        Mock posts that mirror X's markup. The real injector, controller, fire engine and native-action
+        code run here; X's menus are simulated by <code>fakeX.ts</code>.
+      </p>
+      <label>Theme
+        <select id="theme">
+          <option value="light">Light</option>
+          <option value="dim">Dim</option>
+          <option value="dark" selected>Lights out</option>
+        </select>
+      </label>
+      <label>Default action
+        <select id="action">
+          <option value="hide">Burn &amp; Hide</option>
+          <option value="block">Burn &amp; Block</option>
+          <option value="mute">Burn &amp; Mute</option>
+          <option value="animate" selected>Animation Only</option>
+          <option value="ask">Ask Every Time</option>
+        </select>
+      </label>
+      <label>Effect
+        <select id="effect">
+          <option value="fire" selected>🔥 Fire</option>
+          <option value="shred">✂️ Paper shredder</option>
+          <option value="bomb">💣 Bomb</option>
+        </select>
+      </label>
+      <label>Intensity
+        <select id="intensity">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+      </label>
+      <label>Duration <output id="durOut">2.0s</output>
+        <input id="duration" type="range" min="1000" max="4000" step="100" value="2000" />
+      </label>
+      <label>Renderer
+        <select id="renderer">
+          <option value="auto" selected>Auto (WebGL2)</option>
+          <option value="canvas">Canvas 2D fallback</option>
+        </select>
+      </label>
+      <label>Simulated X behaviour
+        <select id="fakeMode">
+          <option value="ok" selected>Works</option>
+          <option value="no-menu">Menu missing (DOM changed)</option>
+          <option value="no-confirm">Confirm sheet missing</option>
+          <option value="silent-fail">Action silently fails</option>
+        </select>
+      </label>
+      <label class="pg-check"><input id="sound" type="checkbox" /> Sound</label>
+      <label class="pg-check"><input id="confirm" type="checkbox" checked /> Confirm block/mute</label>
+      <label class="pg-check"><input id="reduced" type="checkbox" /> Simulate reduced motion</label>
+      <div class="pg-buttons">
+        <button id="burnAll">Burn all visible</button>
+        <button id="reset">Reset posts</button>
+      </div>
+      <div class="pg-stats" id="stats"></div>
+      <div class="pg-fps" id="fps"></div>
+      <p class="pg-note">Click the flame, right-click it for the menu, or <kbd>Alt</kbd>+click anywhere on a post.</p>
+    </aside>
+    <main class="pg-timeline" id="timeline"></main>
+    <div id="layers"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

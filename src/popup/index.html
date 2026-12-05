@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=340" />
+    <title>BurnBlock</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 24 24" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#ff5a00" />
+              <stop offset="1" stop-color="#ffb347" />
+            </linearGradient>
+          </defs>
+          <path id="logoOuter" fill="url(#lg)" />
+          <path id="logoCore" fill="#ffe1a6" />
+        </svg>
+        <div>
+          <div class="name">BurnBlock</div>
+          <div class="tagline" data-i18n="tagline"></div>
+        </div>
+      </div>
+      <label class="switch" data-i18n-title="enabled">
+        <input type="checkbox" id="enabled" />
+        <span class="track"><span class="thumb"></span></span>
+      </label>
+    </header>
+
+    <main id="main">
+      <section>
+        <h2 data-i18n="effect"></h2>
+        <div class="tiles" role="radiogroup" id="effect">
+          <button type="button" role="radio" class="tile tile-fire" data-value="fire">
+            <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="flame-fill" /></svg></span>
+            <span data-i18n="effectFire"></span>
+          </button>
+          <button type="button" role="radio" class="tile tile-shred" data-value="shred">
+            <span class="tile-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke">
+                <path d="M7 9V3.5h10V9" />
+                <rect x="3.5" y="9" width="17" height="5" rx="1.5" />
+                <path d="M7 14v6.5M10 14v5M13 14v6.5M16 14v4.5" />
+              </svg>
+            </span>
+            <span data-i18n="effectShred"></span>
+          </button>
+          <button type="button" role="radio" class="tile tile-bomb" data-value="bomb">
+            <span class="tile-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke">
+                <circle cx="10" cy="14.5" r="6.5" />
+                <path d="M14.6 9.9 16.8 7.7" />
+                <path d="M16.8 7.7c.9-1.6 2.3-2.1 3.6-1.5" />
+                <path d="M21 2.5v1.6M23 4.6h-1.6M19.4 3.4l.9.9" />
+              </svg>
+            </span>
+            <span data-i18n="effectBomb"></span>
+          </button>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-i18n="afterEffect"></h2>
+        <div class="segmented wide" role="radiogroup" id="action">
+          <button type="button" role="radio" data-value="hide">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke">
+              <path d="M3 3l18 18" />
+              <path d="M10.6 6.1A9.6 9.6 0 0 1 12 6c5 0 9 6 9 6a16 16 0 0 1-2.6 3.2M6.5 7.6C4.3 9.2 3 12 3 12s4 6 9 6a8.6 8.6 0 0 0 4-1" />
+              <path d="M9.9 10a3 3 0 0 0 4.1 4.1" />
+            </svg>
+            <span data-i18n="actHide"></span>
+          </button>
+          <button type="button" role="radio" data-value="mute">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke">
+              <path d="M11 5 6 9H3v6h3l5 4z" />
+              <path d="M16 9.5l5 5M21 9.5l-5 5" />
+            </svg>
+            <span data-i18n="actMute"></span>
+          </button>
+          <button type="button" role="radio" data-value="block">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke">
+              <circle cx="12" cy="12" r="8.5" />
+              <path d="M6 6l12 12" />
+            </svg>
+            <span data-i18n="actBlock"></span>
+          </button>
+        </div>
+        <p class="note" id="askNote" data-i18n="askNote" hidden></p>
+      </section>
+
+      <div class="stats" aria-live="polite">
+        <span><b id="statBurned">0</b> <span data-i18n="statBurned"></span></span>
+        <span><b id="statBlocked">0</b> <span data-i18n="statBlocked"></span></span>
+        <span><b id="statMuted">0</b> <span data-i18n="statMuted"></span></span>
+      </div>
+
+      <details class="more" id="more">
+        <summary>
+          <span data-i18n="moreSettings"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke chev"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <div class="more-body">
+          <div class="row">
+            <span data-i18n="speed"></span>
+            <div class="segmented" role="radiogroup" id="speed">
+              <button type="button" role="radio" data-value="fast" data-i18n="speedFast"></button>
+              <button type="button" role="radio" data-value="normal" data-i18n="speedNormal"></button>
+              <button type="button" role="radio" data-value="slow" data-i18n="speedSlow"></button>
+            </div>
+          </div>
+          <div class="row">
+            <span data-i18n="intensity"></span>
+            <div class="segmented" role="radiogroup" id="intensity">
+              <button type="button" role="radio" data-value="low" data-i18n="intensityLow"></button>
+              <button type="button" role="radio" data-value="medium" data-i18n="intensityMedium"></button>
+              <button type="button" role="radio" data-value="high" data-i18n="intensityHigh"></button>
+            </div>
+          </div>
+          <label class="row">
+            <span data-i18n="sound"></span>
+            <span class="switch small"><input type="checkbox" id="sound" /><span class="track"><span class="thumb"></span></span></span>
+          </label>
+          <label class="row">
+            <span data-i18n="confirmBlockMute"></span>
+            <span class="switch small"><input type="checkbox" id="confirm" /><span class="track"><span class="thumb"></span></span></span>
+          </label>
+          <label class="row">
+            <span data-i18n="askEveryTime"></span>
+            <span class="switch small"><input type="checkbox" id="ask" /><span class="track"><span class="thumb"></span></span></span>
+          </label>
+          <div class="links">
+            <button type="button" class="link" id="restore"><span data-i18n="restoreHidden"></span> <em id="hiddenCount"></em></button>
+            <button type="button" class="link danger" id="reset" data-i18n="resetStats"></button>
+          </div>
+        </div>
+      </details>
+    </main>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>

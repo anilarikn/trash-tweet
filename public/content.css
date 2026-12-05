@@ -1,0 +1,200 @@
+/* BurnBlock — in-page styles. Everything is prefixed with .bb- */
+
+.bb-action {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  justify-content: flex-start;
+}
+
+.bb-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 34.75px;
+  height: 34.75px;
+  margin: -8px;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--bb-icon, rgb(113, 118, 123));
+  cursor: pointer;
+  outline: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.bb-btn svg {
+  width: 18.75px;
+  height: 18.75px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+  overflow: visible;
+  transition: filter 0.2s ease, transform 0.2s cubic-bezier(.3,1.6,.5,1);
+}
+.bb-btn:hover,
+.bb-btn:focus-visible {
+  color: #ff7a1a;
+  background-color: rgba(255, 122, 26, 0.1);
+}
+.bb-btn:hover svg,
+.bb-btn:focus-visible svg {
+  filter: drop-shadow(0 0 3px rgba(255, 130, 30, 0.75)) drop-shadow(0 0 7px rgba(255, 90, 0, 0.35));
+  transform: translateY(-0.5px) scale(1.06);
+}
+.bb-btn:hover svg path,
+.bb-btn:focus-visible svg path {
+  fill: rgba(255, 122, 26, 0.18);
+}
+.bb-btn:focus-visible { box-shadow: 0 0 0 2px rgba(255, 122, 26, 0.55); }
+.bb-btn:active svg { transform: scale(0.92); }
+
+.bb-hidden { display: none !important; }
+
+/* ---------- popovers ---------- */
+.bb-pop {
+  position: fixed;
+  z-index: 2147483100;
+  min-width: 220px;
+  max-width: 300px;
+  padding: 6px;
+  box-sizing: border-box;
+  background: #12100f;
+  color: #f4ede7;
+  border: 1px solid rgba(255, 140, 60, 0.18);
+  border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(0, 0, 0, 0.4), 0 0 24px rgba(255, 106, 0, 0.08);
+  font: 500 14px/1.3 TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  animation: bb-pop-in 0.14s cubic-bezier(.2,.9,.3,1.2);
+  transform-origin: top left;
+}
+.bb-pop-out { animation: bb-pop-out 0.12s ease forwards; }
+@keyframes bb-pop-in { from { opacity: 0; transform: scale(0.94) translateY(-4px); } }
+@keyframes bb-pop-out { to { opacity: 0; transform: scale(0.96); } }
+
+.bb-pop svg { width: 16px; height: 16px; flex: none; }
+.bb-pop-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px 9px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  color: #ff9a3c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bb-pop-head svg { color: #ff7a1a; }
+.bb-item {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+.bb-item:hover:not(:disabled),
+.bb-item:focus-visible { background: rgba(255, 122, 26, 0.12); color: #ffb067; outline: none; }
+.bb-item:disabled { opacity: 0.4; cursor: default; }
+.bb-item-block:hover:not(:disabled) { color: #ff8a7a; background: rgba(255, 80, 60, 0.12); }
+
+.bb-fx { display: flex; gap: 6px; padding: 2px 4px 8px; margin-bottom: 4px; border-bottom: 1px solid rgba(127, 127, 127, 0.18); }
+.bb-fx-chip {
+  flex: 1;
+  height: 32px;
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 10px;
+  background: rgba(127, 127, 127, 0.1);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  filter: grayscale(0.35);
+  opacity: 0.8;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s, filter 0.15s;
+}
+.bb-fx-chip:hover,
+.bb-fx-chip:focus-visible { opacity: 1; filter: none; outline: none; border-color: rgba(255, 122, 26, 0.6); }
+.bb-fx-chip[aria-checked='true'] { opacity: 1; filter: none; background: rgba(255, 122, 26, 0.16); border-color: #ff7a1a; }
+
+.bb-confirm { padding: 14px; }
+.bb-pop-title { font-size: 15px; font-weight: 700; margin: 0 2px 12px; }
+.bb-pop-row { display: flex; gap: 8px; justify-content: flex-end; }
+.bb-btn-primary,
+.bb-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font: 700 13.5px/1 inherit;
+  font-family: inherit;
+  cursor: pointer;
+  transition: filter 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+.bb-btn-primary { border: 0; color: #1a0c02; background: linear-gradient(180deg, #ffa24a, #ff6a00); box-shadow: 0 0 16px rgba(255, 106, 0, 0.35); }
+.bb-btn-primary svg path:first-child { fill: #1a0c02; }
+.bb-btn-primary svg path:last-child { fill: #ffe2ae; }
+.bb-btn-primary:hover { filter: brightness(1.08); }
+.bb-btn-ghost { border: 1px solid rgba(255, 255, 255, 0.14); color: #e9e1da; background: transparent; }
+.bb-btn-ghost:hover { background: rgba(255, 255, 255, 0.06); }
+.bb-btn-primary:active, .bb-btn-ghost:active { transform: scale(0.97); }
+.bb-btn-primary:focus-visible, .bb-btn-ghost:focus-visible { outline: 2px solid #ff9a3c; outline-offset: 2px; }
+
+/* ---------- toast ---------- */
+.bb-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 2147483100;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(440px, calc(100vw - 32px));
+  padding: 11px 14px 11px 12px;
+  box-sizing: border-box;
+  transform: translateX(-50%);
+  background: #12100f;
+  color: #f4ede7;
+  border: 1px solid rgba(255, 140, 60, 0.22);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  font: 500 14px/1.35 TwitterChirp, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  animation: bb-toast-in 0.22s cubic-bezier(.2,.9,.3,1.2);
+}
+.bb-toast svg { width: 18px; height: 18px; flex: none; color: #ff7a1a; }
+.bb-toast-error { border-color: rgba(255, 90, 70, 0.35); }
+.bb-toast-error svg { color: #ff5a46; filter: grayscale(0.2); }
+.bb-toast button {
+  margin-left: 6px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 154, 60, 0.4);
+  border-radius: 999px;
+  background: transparent;
+  color: #ffb067;
+  font: 700 13px/1.2 inherit;
+  font-family: inherit;
+  cursor: pointer;
+}
+.bb-toast button:hover { background: rgba(255, 122, 26, 0.12); }
+.bb-toast-out { animation: bb-toast-out 0.25s ease forwards; }
+@keyframes bb-toast-in { from { opacity: 0; transform: translate(-50%, 12px) scale(0.98); } }
+@keyframes bb-toast-out { to { opacity: 0; transform: translate(-50%, 8px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bb-pop, .bb-toast, .bb-pop-out, .bb-toast-out { animation-duration: 0.01ms !important; }
+  .bb-btn svg { transition: none; }
+}

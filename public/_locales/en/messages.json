@@ -1,0 +1,221 @@
+{
+  "extName": {
+    "message": "BurnBlock"
+  },
+  "extDescription": {
+    "message": "Don't argue. Just burn it. Burn, shred or blow up unwanted posts on X, then hide, mute or block."
+  },
+  "tagline": {
+    "message": "Don't argue. Just burn it."
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "actionBlock": {
+    "message": "Burn & Block"
+  },
+  "actionMute": {
+    "message": "Burn & Mute"
+  },
+  "effect": {
+    "message": "Effect"
+  },
+  "effectFire": {
+    "message": "Fire"
+  },
+  "effectShred": {
+    "message": "Shredder"
+  },
+  "effectBomb": {
+    "message": "Bomb"
+  },
+  "intensity": {
+    "message": "Intensity"
+  },
+  "intensityLow": {
+    "message": "Low"
+  },
+  "intensityMedium": {
+    "message": "Medium"
+  },
+  "intensityHigh": {
+    "message": "High"
+  },
+  "sound": {
+    "message": "Sound"
+  },
+  "confirmBlockMute": {
+    "message": "Confirm before block or mute"
+  },
+  "statBurned": {
+    "message": "Burned"
+  },
+  "statBlocked": {
+    "message": "Blocked"
+  },
+  "statMuted": {
+    "message": "Muted"
+  },
+  "restoreHidden": {
+    "message": "Restore hidden posts"
+  },
+  "restoreDone": {
+    "message": "Hidden posts restored"
+  },
+  "resetStats": {
+    "message": "Reset statistics"
+  },
+  "resetConfirm": {
+    "message": "Click again to reset"
+  },
+  "burnButtonLabel": {
+    "message": "Burn this post"
+  },
+  "menuTitle": {
+    "message": "Burn this post"
+  },
+  "menuHide": {
+    "message": "Burn & hide"
+  },
+  "menuMute": {
+    "message": "Burn & mute @$handle$",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "menuBlock": {
+    "message": "Burn & block @$handle$",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "menuAnimate": {
+    "message": "Just play the effect"
+  },
+  "confirmMute": {
+    "message": "Mute @$handle$?",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "confirmBlock": {
+    "message": "Block @$handle$?",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "confirmYes": {
+    "message": "Burn it"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "toastHidden": {
+    "message": "Post burned and hidden."
+  },
+  "toastMuted": {
+    "message": "Burned. @$handle$ is muted.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastBlocked": {
+    "message": "Burned. @$handle$ is blocked.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastFailMute": {
+    "message": "Couldn't mute @$handle$ — post restored.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastFailBlock": {
+    "message": "Couldn't block @$handle$ — post restored.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastAlreadyMuted": {
+    "message": "@$handle$ is already muted — post restored.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastAlreadyBlocked": {
+    "message": "@$handle$ is already blocked — post restored.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastNoAuthor": {
+    "message": "Couldn't identify this post's author."
+  },
+  "toastUndo": {
+    "message": "Undo"
+  },
+  "afterEffect": {
+    "message": "After the effect"
+  },
+  "actHide": {
+    "message": "Hide"
+  },
+  "actMute": {
+    "message": "Mute"
+  },
+  "actBlock": {
+    "message": "Block"
+  },
+  "askNote": {
+    "message": "You pick the action from a menu each time."
+  },
+  "moreSettings": {
+    "message": "More settings"
+  },
+  "speed": {
+    "message": "Speed"
+  },
+  "speedFast": {
+    "message": "Fast"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedSlow": {
+    "message": "Slow"
+  },
+  "askEveryTime": {
+    "message": "Ask every time"
+  }
+}

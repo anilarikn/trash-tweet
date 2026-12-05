@@ -1,0 +1,221 @@
+{
+  "extName": {
+    "message": "BurnBlock"
+  },
+  "extDescription": {
+    "message": "Tartışma. Sadece yak. X'teki istenmeyen gönderileri yak, öğüt ya da patlat; ardından gizle, sessize al veya engelle."
+  },
+  "tagline": {
+    "message": "Tartışma. Sadece yak."
+  },
+  "enabled": {
+    "message": "Etkin"
+  },
+  "actionBlock": {
+    "message": "Yak ve Engelle"
+  },
+  "actionMute": {
+    "message": "Yak ve Sessize Al"
+  },
+  "effect": {
+    "message": "Efekt"
+  },
+  "effectFire": {
+    "message": "Ateş"
+  },
+  "effectShred": {
+    "message": "Öğütücü"
+  },
+  "effectBomb": {
+    "message": "Bomba"
+  },
+  "intensity": {
+    "message": "Yoğunluk"
+  },
+  "intensityLow": {
+    "message": "Az"
+  },
+  "intensityMedium": {
+    "message": "Orta"
+  },
+  "intensityHigh": {
+    "message": "Çok"
+  },
+  "sound": {
+    "message": "Ses"
+  },
+  "confirmBlockMute": {
+    "message": "Engellemeden / sessize almadan önce onay iste"
+  },
+  "statBurned": {
+    "message": "Yakılan"
+  },
+  "statBlocked": {
+    "message": "Engellenen"
+  },
+  "statMuted": {
+    "message": "Sessize alınan"
+  },
+  "restoreHidden": {
+    "message": "Gizli gönderileri geri getir"
+  },
+  "restoreDone": {
+    "message": "Gizli gönderiler geri getirildi"
+  },
+  "resetStats": {
+    "message": "İstatistikleri sıfırla"
+  },
+  "resetConfirm": {
+    "message": "Sıfırlamak için tekrar tıkla"
+  },
+  "burnButtonLabel": {
+    "message": "Bu gönderiyi yak"
+  },
+  "menuTitle": {
+    "message": "Bu gönderiyi yak"
+  },
+  "menuHide": {
+    "message": "Yak ve gizle"
+  },
+  "menuMute": {
+    "message": "Yak ve @$handle$ hesabını sessize al",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "menuBlock": {
+    "message": "Yak ve @$handle$ hesabını engelle",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "menuAnimate": {
+    "message": "Sadece efekti oynat"
+  },
+  "confirmMute": {
+    "message": "@$handle$ sessize alınsın mı?",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "confirmBlock": {
+    "message": "@$handle$ engellensin mi?",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "confirmYes": {
+    "message": "Yak"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "toastHidden": {
+    "message": "Gönderi yakıldı ve gizlendi."
+  },
+  "toastMuted": {
+    "message": "Yakıldı. @$handle$ sessize alındı.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastBlocked": {
+    "message": "Yakıldı. @$handle$ engellendi.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastFailMute": {
+    "message": "@$handle$ sessize alınamadı — gönderi geri getirildi.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastFailBlock": {
+    "message": "@$handle$ engellenemedi — gönderi geri getirildi.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastAlreadyMuted": {
+    "message": "@$handle$ zaten sessizde — gönderi geri getirildi.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastAlreadyBlocked": {
+    "message": "@$handle$ zaten engelli — gönderi geri getirildi.",
+    "placeholders": {
+      "handle": {
+        "content": "$1",
+        "example": "jack"
+      }
+    }
+  },
+  "toastNoAuthor": {
+    "message": "Bu gönderinin yazarı belirlenemedi."
+  },
+  "toastUndo": {
+    "message": "Geri al"
+  },
+  "afterEffect": {
+    "message": "Efektten sonra"
+  },
+  "actHide": {
+    "message": "Gizle"
+  },
+  "actMute": {
+    "message": "Sessize al"
+  },
+  "actBlock": {
+    "message": "Engelle"
+  },
+  "askNote": {
+    "message": "Her seferinde ne yapılacağını menüden seçersin."
+  },
+  "moreSettings": {
+    "message": "Diğer ayarlar"
+  },
+  "speed": {
+    "message": "Hız"
+  },
+  "speedFast": {
+    "message": "Hızlı"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedSlow": {
+    "message": "Yavaş"
+  },
+  "askEveryTime": {
+    "message": "Her seferinde sor"
+  }
+}
